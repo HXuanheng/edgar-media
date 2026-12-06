@@ -1,0 +1,111 @@
+{
+  "cik": "0002040491",
+  "ticker": "ASIC",
+  "currency": "USD",
+  "schema": 3,
+  "fiscal_years": [
+    2025,
+    2024,
+    2023
+  ],
+  "updated": "2026-12-06T01:29:18Z",
+  "source": "SEC EDGAR XBRL companyfacts",
+  "statements": {
+    "income": [
+      {
+        "label": "Revenue",
+        "unit": "USD",
+        "values": {
+          "2024": 343834000,
+          "2025": 424339000
+        }
+      },
+      {
+        "label": "Net income",
+        "unit": "USD",
+        "values": {
+          "2024": 47090000,
+          "2025": 74002000
+        }
+      },
+      {
+        "label": "Diluted EPS",
+        "unit": "USD/shares",
+        "values": {
+          "2024": 1.28,
+          "2025": 1.58
+        }
+      }
+    ],
+    "balance": [
+      {
+        "label": "Total assets",
+        "unit": "USD",
+        "values": {
+          "2024": 1123438000,
+          "2025": 1474313000
+        }
+      },
+      {
+        "label": "Total liabilities",
+        "unit": "USD",
+        "values": {
+          "2024": 724631000,
+          "2025": 859454000
+        }
+      },
+      {
+        "label": "Stockholders' equity",
+        "unit": "USD",
+        "values": {
+          "2023": 322197000,
+          "2024": 398807000,
+          "2025": 614859000
+        }
+      },
+      {
+        "label": "Cash & equivalents",
+        "unit": "USD",
+        "values": {
+          "2024": 26573000,
+          "2025": 29721000
+        }
+      }
+    ],
+    "cashflow": [
+      {
+        "label": "Operating cash flow",
+        "unit": "USD",
+        "values": {
+          "2024": 125611000,
+          "2025": 147190000
+        }
+      },
+      {
+        "label": "Investing cash flow",
+        "unit": "USD",
+        "values": {
+          "2024": -363270000,
+          "2025": -274151000
+        }
+      },
+      {
+        "label": "Financing cash flow",
+        "unit": "USD",
+        "values": {
+          "2024": -414000,
+          "2025": 130109000
+        }
+      },
+      {
+        "label": "Capital expenditure",
+        "unit": "USD",
+        "values": {
+          "2024": 164000,
+          "2025": 6466000
+        }
+      }
+    ]
+  },
+  "based_on_accession": "0002040491-26-000058"
+}
